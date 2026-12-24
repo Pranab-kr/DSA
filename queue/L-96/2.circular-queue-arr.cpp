@@ -42,7 +42,7 @@ class queue{
                 cout<<"Queue is underflow"<<endl;
                 return;
             }
-            else if(front == rear){
+            else if(front == rear){ // when single ele present on dequeue
                 cout<<"popped "<< arr[front] <<" From the queue"<<endl;
                 rear = front = -1; // reset the queue
                 return;

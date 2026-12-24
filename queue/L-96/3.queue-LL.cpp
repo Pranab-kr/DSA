@@ -13,7 +13,6 @@ class Node{
 };
 
 class Queue{
-    int data;
     Node* front, *rear;
 
     public:
