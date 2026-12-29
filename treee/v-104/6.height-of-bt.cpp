@@ -11,7 +11,7 @@ class Solution {
       if(root == NULL)
         return 0;
         
-        return 1+ max(total(root->left), total(root->right));
+        return 1 + max(total(root->left), total(root->right));
     }
     
     int height(Node* root) {

@@ -3,7 +3,7 @@
 
 
 // Time Complexity: O(n)
-// Auxiliary Space: O(n)
+// Auxiliary Space: O(n) or O(w) , w = max width of the tree
 class Solution {
   public:
   
