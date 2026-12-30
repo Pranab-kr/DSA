@@ -15,11 +15,10 @@ class Solution {
        while(!st.empty()){
            Node* temp = st.top();
            st.pop();
-
+            
            ans.push_back(temp->data);
 
-
-           if(temp->left)
+           if(temp->left) // we push L then R in stack cause we want this formate RL in stack
                st.push(temp->left);
        
            if(temp->right)

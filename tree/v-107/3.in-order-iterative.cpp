@@ -20,7 +20,7 @@ class Solution {
             int flag = v.top();
             v.pop();
             
-            if(!flag){
+            if(!flag){ // first time visit
                 if(temp->right){
                     s.push(temp->right);
                     v.push(0);
@@ -33,7 +33,7 @@ class Solution {
                     s.push(temp->left);
                     v.push(0);
                 }
-            } else{
+            } else{ // second time visit
                 ans.push_back(temp->data);
             }
         }

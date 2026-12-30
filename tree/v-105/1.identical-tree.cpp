@@ -12,6 +12,10 @@ class Solution {
         
         if((!r1 && r2) || (r1 && !r2)) 
             return false;
+        
+        //or short version of check if either one is null cause we already cheecked that if both are NULL
+        // if((!r1 || !r2) 
+        //     return false;
             
         if(r1->data != r2->data)
             return false;

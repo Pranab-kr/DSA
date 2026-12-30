@@ -2,7 +2,7 @@
 // https://www.geeksforgeeks.org/problems/preorder-traversal-iterative/1
 
 // Time Complexity: O(n)
-// Auxiliary Space: O(h) or worst O(n)
+// Auxiliary Space: O(h) or worst O(n)  , for O(1) morris trav ig
 
 class Solution {
   public:
@@ -18,7 +18,7 @@ class Solution {
             
             ans.push_back(temp->data);
             
-            if(temp->right)
+            if(temp->right) // we push R then L in stack cause we want this formate LR in stack
                 st.push(temp->right);
                 
             if(temp->left)
