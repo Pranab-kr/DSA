@@ -1,10 +1,8 @@
 // Balanced Tree Check
 // https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1
 
-// Time Complexity: O(n)
 // Auxiliary Space: O(h)
-
-// Mine approch
+// Mine approch : TC -> O(n)
 class Solution {
   public:
   
@@ -31,6 +29,8 @@ class Solution {
     }
 };
 
+// Time Complexity: O(n)
+// Auxiliary Space: O(h)
 //Method 2:
 class Solution {
   public:
