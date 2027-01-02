@@ -4,6 +4,13 @@ https://www.geeksforgeeks.org/problems/delete-a-node-from-bst/1
 // Time Complexity: O(Height of the BST)
 // Auxiliary Space: O(Height of the BST)
 
+// In a Binary Search Tree (BST), the inorder predecessor of a node is the node with the largest value smaller than the current node.
+// For example:
+
+// 20 → 30 → 40 → 50 → 60 → 70 → 80
+// - Inorder predecessor = Maximum value in left subtree.
+// - Inorder successor = Minimum value in right subtree.
+
 class Solution {
   public:
     Node* delNode(Node* root, int x) {
