@@ -59,7 +59,7 @@ class Solution {
                 delete root;
                 return child;
             } else{
-                // Predecessor is directly root->left; just attach root->right
+                // Predecessor is directly root->left position so; just attach root->right
                 child->right = root->right;
                 delete root;
                 return child;
